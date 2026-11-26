@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R7 Topup - দ্রুত ও বিশ্বস্ত Free Fire ডায়মন্ড টপআপ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Inter', sans-serif;
+            background-color: #070b14;
+            color: #f8fafc;
+        }
+        .glass-nav {
+            background: rgba(11, 17, 32, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .package-card {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .package-card:hover {
+            transform: translateY(-2px);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" onclick="showCategories(); return false;" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 via-orange-500 to-red-600 flex items-center justify-center shadow-lg shadow-orange-500/20 group-hover:scale-105 transition-transform">
+                    <span class="font-extrabold text-slate-950 text-lg tracking-tighter">R7</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-tight text-white leading-none">
+                        R7 <span class="text-amber-400">Topup</span>
+                    </h1>
+                    <p class="text-[11px] text-slate-400 font-medium">ইনস্ট্যান্ট ডায়মন্ড শপ</p>
+                </div>
+            </a>
+
+            <!-- Right Actions: User Profile Button -->
+            <div class="flex items-center gap-2.5">
+                <button id="auth-nav-btn" onclick="openAuthModal()" class="flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl transition shadow-md shadow-amber-500/10">
+                    <i class="fa-solid fa-user"></i>
+                    <span id="nav-user-text">প্রোফাইল / সাইনআপ</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 space-y-6">
+
+        <!-- Hero Notice Banner -->
+        <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-indigo-950/70 to-slate-900 border border-slate-800 p-5 sm:p-6 shadow-xl">
+            <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> অটোমেটিক ও ফাস্ট ডেলিভারি
+                    </span>
+                    <h2 class="text-xl sm:text-2xl font-bold text-white">বাংলাদেশের সেরা Free Fire টপআপ সেন্টার</h2>
+                    <p class="text-slate-300 text-xs sm:text-sm mt-1">শুধুমাত্র Player UID দিয়ে মাত্র ১-৩ মিনিটের মধ্যে ডায়মন্ড বুঝে নিন।</p>
+                </div>
+                <div class="flex items-center gap-3 text-xs text-slate-300 bg-slate-950/70 px-4 py-2.5 rounded-xl border border-slate-800">
+                    <i class="fa-solid fa-headset text-amber-400 text-lg"></i>
+                    <div>
+                        <p class="text-slate-400">সাপোর্ট (সকাল ৯টা - রাত ১২টা)</p>
+                        <p class="font-semibold text-white">WhatsApp: 01825349907</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Two Column Order Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+            <!-- Left Column: Steps 1 & 2 (7 cols on desktop) -->
+            <div class="lg:col-span-7 space-y-6">
+
+                <!-- Step 1: Player UID Input -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-7 h-7 rounded-lg bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center">১</span>
+                        <h3 class="text-base sm:text-lg font-bold text-white">প্লেয়ার তথ্য দিন</h3>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <div class="relative flex-1">
+                            <input type="number" id="player-uid" placeholder="আপনার Free Fire UID দিন (যেমন: 123456789)"
+                                class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition font-mono">
+                        </div>
+                        <button onclick="verifyUID()" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 font-semibold text-sm border border-slate-700 transition whitespace-nowrap">
+                            <i class="fa-solid fa-magnifying-glass mr-1.5"></i> চেক করুন
+                        </button>
+                    </div>
+                    <!-- Verified Player Badge -->
+                    <div id="player-verified-badge" class="hidden mt-3 px-3.5 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-between text-xs">
+                        <span class="text-emerald-400 font-medium"><i class="fa-solid fa-circle-check mr-1.5"></i> প্লেয়ার পাওয়া গেছে: <strong id="verified-name" class="text-white">FF_Survivor</strong></span>
+                        <span class="text-slate-400">BD Server</span>
+                    </div>
+                </div>
+
+                <!-- Step 2: Game Topup Categories & Packages -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-lg">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-lg bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center">২</span>
+                            <h3 class="text-base sm:text-lg font-bold text-white flex items-center gap-1.5">
+                                Game Topup <i class="fa-solid fa-bolt text-amber-400 text-sm"></i>
+                            </h3>
+                        </div>
+                        <button id="back-to-categories-btn" onclick="showCategories()" class="hidden text-xs font-bold bg-slate-800 hover:bg-slate-700 text-amber-400 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> সব ক্যাটাগরি
+                        </button>
+                    </div>
+
+                    <!-- Category Cards Grid (Premium 3D Game Graphics) -->
+                    <div id="categories-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        <!-- 1. UID Topup [BD] -->
+                        <div onclick="openCategory('uid')" class="package-card cursor-pointer rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 hover:border-sky-400 transition-all shadow-lg group">
+                            <div class="relative h-32 sm:h-36 bg-gradient-to-b from-slate-100 via-sky-400 to-blue-700 flex flex-col items-center justify-center p-2 overflow-hidden">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.6)_0%,transparent_70%)]"></div>
+                                <span class="absolute top-2 left-2 bg-slate-950/85 text-amber-400 text-[9px] font-black px-2 py-0.5 rounded-md shadow">R7 TOPUP</span>
+                                <!-- 3D Free Fire Diamond Stack SVG -->
+                                <svg class="relative z-10 w-16 h-16 drop-shadow-[0_6px_12px_rgba(3,105,161,0.7)] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 80 80" fill="none">
+                                    <defs>
+                                        <linearGradient id="ffGemMain" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0%" stop-color="#e0f2fe"/>
+                                            <stop offset="45%" stop-color="#38bdf8"/>
+                                            <stop offset="100%" stop-color="#0284c7"/>
+                                        </linearGradient>
+                                        <linearGradient id="ffGemSide" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#7dd3fc"/>
+                                            <stop offset="100%" stop-color="#0369a1"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="20,24 32,34 20,54 8,34" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+                                    <polygon points="60,24 72,34 60,54 48,34" fill="#0ea5e9" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+                                    <polygon points="40,10 64,30 40,68 16,30" fill="url(#ffGemMain)" stroke="#ffffff" stroke-width="2.5"/>
+                                    <polygon points="40,10 52,30 40,68 28,30" fill="#bae6fd" opacity="0.75"/>
+                                    <polygon points="16,30 64,30 40,10" fill="#ffffff" opacity="0.45"/>
+                                    <polygon points="28,30 52,30 40,68" fill="url(#ffGemSide)" opacity="0.6"/>
+                                </svg>
+                                <span class="relative z-10 mt-1 text-xs font-black text-amber-300 drop-shadow-[0_2px_3px_rgba(0,0,0,0.95)] tracking-tight">আইডি কোড টপআপ</span>
+                            </div>
+                            <div class="p-2.5 text-center bg-slate-950 border-t border-slate-800/80">
+                                <h4 class="text-xs font-extrabold text-white truncate">UID Topup [BD]</h4>
+                            </div>
+                        </div>
+
+                        <!-- 2. Weekly -->
+                        <div onclick="openCategory('weekly')" class="package-card cursor-pointer rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 hover:border-purple-400 transition-all shadow-lg group">
+                            <div class="relative h-32 sm:h-36 bg-gradient-to-b from-slate-100 via-purple-500 to-indigo-900 flex flex-col items-center justify-center p-2 overflow-hidden">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.5)_0%,transparent_70%)]"></div>
+                                <span class="absolute top-2 left-2 bg-slate-950/85 text-amber-400 text-[9px] font-black px-2 py-0.5 rounded-md shadow">R7 TOPUP</span>
+                                <!-- 3D Purple Weekly Membership Card SVG -->
+                                <svg class="relative z-10 w-16 h-16 drop-shadow-[0_6px_12px_rgba(88,28,135,0.8)] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 80 80" fill="none">
+                                    <defs>
+                                        <linearGradient id="weeklyCardGrad" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0%" stop-color="#c084fc"/>
+                                            <stop offset="50%" stop-color="#7e22ce"/>
+                                            <stop offset="100%" stop-color="#4c1d95"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M26 22 L31 12 L40 19 L49 12 L54 22 Z" fill="#facc15" stroke="#fef08a" stroke-width="1.5"/>
+                                    <rect x="12" y="23" width="56" height="38" rx="7" fill="url(#weeklyCardGrad)" stroke="#f3e8ff" stroke-width="2.5"/>
+                                    <rect x="16" y="27" width="48" height="30" rx="4" stroke="#facc15" stroke-width="1.2" stroke-dasharray="3 2"/>
+                                    <text x="23" y="49" fill="#ffffff" font-family="Inter, sans-serif" font-weight="900" font-size="20">W</text>
+                                    <polygon points="54,34 61,41 54,50 47,41" fill="#38bdf8" stroke="#ffffff" stroke-width="1.2"/>
+                                </svg>
+                                <span class="relative z-10 mt-1 text-xs font-black text-amber-300 drop-shadow-[0_2px_3px_rgba(0,0,0,0.95)]">উইকলি মেম্বারশিপ</span>
+                            </div>
+                            <div class="p-2.5 text-center bg-slate-950 border-t border-slate-800/80">
+                                <h4 class="text-xs font-extrabold text-white truncate">Weekly</h4>
+                            </div>
+                        </div>
+
+                        <!-- 3. Weekly Lite -->
+                        <div onclick="openCategory('weekly_lite')" class="package-card cursor-pointer rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 hover:border-cyan-400 transition-all shadow-lg group">
+                            <div class="relative h-32 sm:h-36 bg-gradient-to-b from-slate-100 via-cyan-500 to-blue-900 flex flex-col items-center justify-center p-2 overflow-hidden">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.5)_0%,transparent_70%)]"></div>
+                                <span class="absolute top-2 left-2 bg-slate-950/85 text-amber-400 text-[9px] font-black px-2 py-0.5 rounded-md shadow">R7 TOPUP</span>
+                                <!-- 3D Cyan Weekly Lite Card SVG -->
+                                <svg class="relative z-10 w-16 h-16 drop-shadow-[0_6px_12px_rgba(14,116,144,0.8)] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 80 80" fill="none">
+                                    <defs>
+                                        <linearGradient id="liteCardGrad" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0%" stop-color="#67e8f9"/>
+                                            <stop offset="50%" stop-color="#0284c7"/>
+                                            <stop offset="100%" stop-color="#1e3a8a"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect x="12" y="21" width="56" height="40" rx="7" fill="url(#liteCardGrad)" stroke="#cffafe" stroke-width="2.5"/>
+                                    <polygon points="27,32 36,40 27,51 18,40" fill="#bae6fd" stroke="#ffffff" stroke-width="1.5"/>
+                                    <text x="40" y="45" fill="#ffffff" font-family="Inter, sans-serif" font-weight="900" font-size="13">LITE</text>
+                                    <circle cx="58" cy="28" r="5" fill="#facc15" stroke="#ffffff" stroke-width="1.2"/>
+                                </svg>
+                                <span class="relative z-10 mt-1 text-xs font-black text-amber-300 drop-shadow-[0_2px_3px_rgba(0,0,0,0.95)]">উইকলি লাইট</span>
+                            </div>
+                            <div class="p-2.5 text-center bg-slate-950 border-t border-slate-800/80">
+                                <h4 class="text-xs font-extrabold text-white truncate">Weekly Lite [BD]</h4>
+                            </div>
+                        </div>
+
+                        <!-- 4. Monthly -->
+                        <div onclick="openCategory('monthly')" class="package-card cursor-pointer rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 hover:border-amber-400 transition-all shadow-lg group">
+                            <div class="relative h-32 sm:h-36 bg-gradient-to-b from-slate-100 via-amber-500 to-red-800 flex flex-col items-center justify-center p-2 overflow-hidden">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.55)_0%,transparent_70%)]"></div>
+                                <span class="absolute top-2 left-2 bg-slate-950/85 text-amber-400 text-[9px] font-black px-2 py-0.5 rounded-md shadow">R7 TOPUP</span>
+                                <!-- 3D VIP Golden Monthly Card SVG -->
+                                <svg class="relative z-10 w-16 h-16 drop-shadow-[0_6px_12px_rgba(180,83,9,0.85)] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 80 80" fill="none">
+                                    <defs>
+                                        <linearGradient id="monthlyGoldGrad" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0%" stop-color="#fef08a"/>
+                                            <stop offset="45%" stop-color="#f59e0b"/>
+                                            <stop offset="100%" stop-color="#b45309"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M24 21 L30 10 L40 18 L50 10 L56 21 Z" fill="#ef4444" stroke="#fef08a" stroke-width="1.8"/>
+                                    <rect x="12" y="22" width="56" height="40" rx="7" fill="url(#monthlyGoldGrad)" stroke="#ffffff" stroke-width="2.5"/>
+                                    <rect x="16" y="26" width="48" height="32" rx="4" stroke="#78350f" stroke-width="1.5"/>
+                                    <text x="21" y="49" fill="#451a03" font-family="Inter, sans-serif" font-weight="900" font-size="21">M</text>
+                                    <polygon points="54,33 62,41 54,51 46,41" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+                                </svg>
+                                <span class="relative z-10 mt-1 text-xs font-black text-white drop-shadow-[0_2px_3px_rgba(0,0,0,0.95)]">মান্থলি মেম্বারশিপ</span>
+                            </div>
+                            <div class="p-2.5 text-center bg-slate-950 border-t border-slate-800/80">
+                                <h4 class="text-xs font-extrabold text-white truncate">Monthly</h4>
+                            </div>
+                        </div>
+
+                        <!-- 5. Level Up Pass -->
+                        <div onclick="openCategory('levelup')" class="package-card cursor-pointer rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 hover:border-emerald-400 transition-all shadow-lg group">
+                            <div class="relative h-32 sm:h-36 bg-gradient-to-b from-slate-100 via-emerald-500 to-teal-900 flex flex-col items-center justify-center p-2 overflow-hidden">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.55)_0%,transparent_70%)]"></div>
+                                <span class="absolute top-2 left-2 bg-slate-950/85 text-amber-400 text-[9px] font-black px-2 py-0.5 rounded-md shadow">R7 TOPUP</span>
+                                <!-- 3D Diamond Crate + Level Up Arrow SVG -->
+                                <svg class="relative z-10 w-16 h-16 drop-shadow-[0_6px_12px_rgba(6,95,70,0.85)] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 80 80" fill="none">
+                                    <polygon points="32,20 40,28 32,38 24,28" fill="#7dd3fc" stroke="#ffffff" stroke-width="1.5"/>
+                                    <polygon points="48,18 56,26 48,36 40,26" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+                                    <polygon points="40,23 48,31 40,41 32,31" fill="#e0f2fe" stroke="#ffffff" stroke-width="1.5"/>
+                                    <rect x="18" y="34" width="44" height="28" rx="4" fill="#1e293b" stroke="#facc15" stroke-width="2.2"/>
+                                    <line x1="18" y1="44" x2="62" y2="44" stroke="#facc15" stroke-width="2"/>
+                                    <path d="M40 58 L40 47 M35 51 L40 46 L45 51" stroke="#facc15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span class="relative z-10 mt-1 text-xs font-black text-amber-300 drop-shadow-[0_2px_3px_rgba(0,0,0,0.95)]">লেভেল আপ পাস</span>
+                            </div>
+                            <div class="p-2.5 text-center bg-slate-950 border-t border-slate-800/80">
+                                <h4 class="text-xs font-extrabold text-white truncate">Level Up Pass</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selected Category Packages View (Hidden initially until a category is clicked) -->
+                    <div id="category-packages-view" class="hidden">
+                        <div class="mb-3 pb-2 border-b border-slate-800 flex items-center justify-between">
+                            <span id="active-category-title" class="text-sm font-bold text-amber-400">UID Topup [BD]</span>
+                            <span class="text-[11px] text-slate-400">প্যাকেজ সিলেক্ট করুন</span>
+                        </div>
+                        <div id="packages-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <!-- Packages injected by JS -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Column: Step 3 (Direct Send Money), Order History & Lucky Spin (5 cols on desktop) -->
+            <div class="lg:col-span-5 space-y-6">
+                
+                <!-- Step 3: Payment & Order Confirmation -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-7 h-7 rounded-lg bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center">৩</span>
+                        <h3 class="text-base sm:text-lg font-bold text-white">পেমেন্ট ও অর্ডার</h3>
+                    </div>
+
+                    <!-- Order Summary Box -->
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 mb-4 space-y-2 text-xs sm:text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">সিলেক্টেড প্যাকেজ:</span>
+                            <span id="summary-pkg" class="font-medium text-slate-400">সিলেক্ট করা হয়নি</span>
+                        </div>
+                        <div class="flex justify-between pt-2 border-t border-slate-800/80">
+                            <span class="text-slate-300 font-semibold">মোট পেমেন্ট:</span>
+                            <span id="summary-total" class="text-amber-400 font-extrabold text-base">৳0</span>
+                        </div>
+                    </div>
+
+                    <!-- Direct bKash Send Money Box -->
+                    <div class="bg-pink-600/10 border border-pink-500/30 rounded-xl p-3.5 mb-4">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-bold text-pink-400 flex items-center gap-1.5">
+                                <i class="fa-solid fa-paper-plane"></i> <span id="pay-method-label">bKash</span> Send Money (Personal)
+                            </span>
+                            <button onclick="copyNumber()" class="bg-pink-600 hover:bg-pink-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg transition">
+                                <i class="fa-regular fa-copy mr-1"></i> কপি
+                            </button>
+                        </div>
+                        <p id="pay-number" class="text-lg font-mono font-extrabold text-white tracking-wider">01953105149</p>
+                        <p class="text-[11px] text-slate-400 mt-1">উপরের নম্বরে Send Money করে নিচের তথ্য দিন:</p>
+                    </div>
+
+                    <!-- Payment Inputs -->
+                    <div class="space-y-3">
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">যে নম্বর থেকে টাকা পাঠিয়েছেন</label>
+                            <input type="tel" id="sender-phone" placeholder="01XXXXXXXXX" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500 font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Transaction ID (TrxID - ১০ অক্ষর)</label>
+                            <input type="text" id="trx-id" maxlength="10" placeholder="যেমন: 9H7G6F5D4S" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white uppercase focus:outline-none focus:border-amber-500 font-mono">
+                        </div>
+                        <button onclick="submitOrder()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> অর্ডার কনফার্ম করুন
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recent Orders -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-lg">
+                    <h3 class="text-sm font-bold text-white mb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-amber-400"></i> সাম্প্রতিক অর্ডারসমূহ
+                    </h3>
+                    <div id="order-history-list" class="space-y-2.5 max-h-56 overflow-y-auto pr-1">
+                        <!-- Orders injected by JS -->
+                    </div>
+                </div>
+
+                <!-- Medium Side Lucky Spin (24h Cooldown, Requires Signup, Always lands on 0) -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 shadow-lg text-center relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-1.5">
+                            <svg class="w-4 h-4" viewBox="0 0 64 64" fill="none">
+                                <polygon points="32,4 58,22 32,60 6,22" fill="#38bdf8" stroke="#bae6fd" stroke-width="3"/>
+                            </svg>
+                            ডেইলি ফ্রি স্পিন
+                        </h3>
+                        <span class="text-[10px] bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded-full font-semibold">২৪ ঘণ্টায় ১ বার</span>
+                    </div>
+
+                    <!-- Wheel Container -->
+                    <div class="relative w-44 h-44 mx-auto my-2 flex items-center justify-center">
+                        <!-- Top Pointer -->
+                        <div class="absolute -top-2 left-1/2 -translate-x-1/2 z-20 w-0 h-0 border-l-[9px] border-l-transparent border-r-[9px] border-r-transparent border-t-[16px] border-t-amber-400 drop-shadow"></div>
+
+                        <!-- Rotating Wheel -->
+                        <div id="spin-wheel" class="w-40 h-40 rounded-full border-4 border-amber-400 shadow-[0_0_20px_rgba(245,158,11,0.25)] relative overflow-hidden transition-transform duration-[4000ms] ease-out"
+                             style="background: conic-gradient(#ef4444 0deg 90deg, #0284c7 90deg 180deg, #7c3aed 180deg 270deg, #059669 270deg 360deg);">
+                            
+                            <!-- Slice 1 (0-90 deg): 0 -->
+                            <div class="absolute top-5 right-6 text-white font-black text-base rotate-45 drop-shadow">0</div>
+                            
+                            <!-- Slice 2 (90-180 deg): 25 Diamond (Premium Game Diamond SVG) -->
+                            <div class="absolute bottom-4 right-4 text-white font-extrabold text-[10px] leading-tight rotate-[135deg] text-center flex flex-col items-center">
+                                <svg class="w-5 h-5 drop-shadow" viewBox="0 0 64 64" fill="none">
+                                    <polygon points="32,4 58,22 32,60 6,22" fill="#7dd3fc" stroke="#ffffff" stroke-width="2.5"/>
+                                    <polygon points="32,4 44,22 32,60 20,22" fill="#e0f2fe" opacity="0.85"/>
+                                </svg>
+                                <span>25</span>
+                            </div>
+                            
+                            <!-- Slice 3 (180-270 deg): Weekly (Crown Badge) -->
+                            <div class="absolute bottom-5 left-4 text-amber-200 font-extrabold text-[10px] leading-tight -rotate-[135deg] text-center flex flex-col items-center">
+                                <i class="fa-solid fa-crown text-amber-300 text-xs mb-0.5 drop-shadow"></i>
+                                <span>Weekly</span>
+                            </div>
+                            
+                            <!-- Slice 4 (270-360 deg): 30 Diamond (Premium Game Diamond SVG) -->
+                            <div class="absolute top-4 left-4 text-white font-extrabold text-[10px] leading-tight -rotate-45 text-center flex flex-col items-center">
+                                <svg class="w-5 h-5 drop-shadow" viewBox="0 0 64 64" fill="none">
+                                    <polygon points="32,4 58,22 32,60 6,22" fill="#7dd3fc" stroke="#ffffff" stroke-width="2.5"/>
+                                    <polygon points="32,4 44,22 32,60 20,22" fill="#e0f2fe" opacity="0.85"/>
+                                </svg>
+                                <span>30</span>
+                            </div>
+
+                            <!-- Center Hub -->
+                            <div class="absolute inset-0 m-auto w-9 h-9 rounded-full bg-slate-950 border-2 border-amber-400 flex items-center justify-center text-amber-400 text-[10px] font-black shadow-md">
+                                R7
+                            </div>
+                        </div>
+                    </div>
+
+                    <p id="spin-status-text" class="text-[11px] text-slate-400 mb-2.5">সাইনআপ করে ভাগ্য পরীক্ষা করুন!</p>
+                    <button id="spin-btn" onclick="startLuckySpin()" class="w-full py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-extrabold text-xs transition shadow-md disabled:opacity-50 disabled:cursor-not-allowed">
+                        <i class="fa-solid fa-play mr-1"></i> স্পিন করুন
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-800/80 py-6 px-4 mt-10">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div class="text-center sm:text-left">
+                <p class="font-bold text-white text-sm">R7 Topup</p>
+                <p class="mt-0.5">© 2026 R7 Topup. সর্বস্বত্ব সংরক্ষিত।</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/8801825349907" target="_blank" class="hover:text-emerald-400 flex items-center gap-1.5 transition">
+                    <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i> WhatsApp: 01825349907
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- User Profile / Auth Modal -->
+    <div id="auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                <h3 id="modal-title" class="text-base font-bold text-white">প্রোফাইল সেটআপ</h3>
+                <button onclick="closeAuthModal()" class="text-slate-400 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Auth Form View -->
+            <div id="auth-view" class="space-y-3">
+                <div>
+                    <label class="block text-xs text-slate-400 mb-1">আপনার নাম</label>
+                    <input type="text" id="auth-name" placeholder="যেমন: Rakib Hasan" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-400 mb-1">মোবাইল নম্বর</label>
+                    <input type="tel" id="auth-phone" placeholder="01XXXXXXXXX" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-400 mb-1">আপনার Free Fire UID (ঐচ্ছিক)</label>
+                    <input type="number" id="auth-uid" placeholder="123456789" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500 font-mono">
+                </div>
+                <button onclick="saveUserAuth()" class="w-full py-2.5 mt-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">
+                    প্রোফাইল সেভ করুন
+                </button>
+            </div>
+
+            <!-- Profile View (When Logged In) -->
+            <div id="profile-view" class="hidden space-y-4">
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-amber-500 to-orange-600 flex items-center justify-center text-slate-950 font-bold text-xl">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h4 id="prof-name" class="font-bold text-white truncate">Player Name</h4>
+                        <p id="prof-phone" class="text-xs text-slate-400 font-mono">01XXXXXXXXX</p>
+                        <p class="text-xs text-amber-400 font-mono mt-0.5">UID: <span id="prof-uid">Not Set</span></p>
+                    </div>
+                </div>
+
+                <button onclick="logoutUser()" class="w-full py-2.5 rounded-xl bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/20 text-xs font-semibold transition">
+                    <i class="fa-solid fa-right-from-bracket mr-1"></i> লগআউট করুন
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-800 border border-slate-700 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm font-medium">
+        <i id="toast-icon" class="fa-solid fa-circle-info text-amber-400"></i>
+        <span id="toast-msg">Notification</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Category-wise Packages Data
+        const packages = [
+            // UID Topup [BD] (Only Normal Diamond Topup)
+            { id: 1, name: '25 Diamond', price: 25, category: 'uid', tag: '' },
+            { id: 2, name: '50 Diamond', price: 45, category: 'uid', tag: '' },
+            { id: 3, name: '115 Diamond', price: 85, category: 'uid', tag: 'জনপ্রিয়' },
+            { id: 4, name: '240 Diamond', price: 170, category: 'uid', tag: '' },
+            { id: 5, name: '355 Diamond', price: 255, category: 'uid', tag: '' },
+            { id: 6, name: '480 Diamond', price: 340, category: 'uid', tag: '' },
+            { id: 7, name: '610 Diamond', price: 420, category: 'uid', tag: 'বেস্ট ভ্যালু' },
+            { id: 8, name: '1240 Diamond', price: 830, category: 'uid', tag: '' },
+            { id: 9, name: '2530 Diamond', price: 1650, category: 'uid', tag: '' },
+
+            // Weekly Category
+            { id: 10, name: '1x Weekly Membership', price: 160, category: 'weekly', tag: 'হট' },
+            { id: 11, name: '2x Weekly Membership', price: 315, category: 'weekly', tag: '' },
+
+            // Weekly Lite Category
+            { id: 12, name: '1x Weekly Lite', price: 45, category: 'weekly_lite', tag: 'অফার' },
+            { id: 13, name: '2x Weekly Lite', price: 88, category: 'weekly_lite', tag: '' },
+
+            // Monthly Category
+            { id: 14, name: '1x Monthly Membership', price: 780, category: 'monthly', tag: 'বেস্ট' },
+            { id: 15, name: 'Weekly + Monthly Combo', price: 930, category: 'monthly', tag: '' },
+
+            // Level Up Pass Category
+            { id: 16, name: 'Level Up Pass (Full)', price: 190, category: 'levelup', tag: 'অফার' }
+        ];
+
+        const categoryTitles = {
+            uid: 'UID Topup [BD] - নরমাল ডায়মন্ড',
+            weekly: 'Weekly Membership',
+            weekly_lite: 'Weekly Lite [BD Server]',
+            monthly: 'Monthly Membership',
+            levelup: 'Level Up Pass'
+        };
+
+        // App State
+        let selectedPackage = null;
+        let activeCategory = null;
+        let selectedPayment = { method: 'bKash', number: '01953105149' };
+        let orders = JSON.parse(localStorage.getItem('r7_orders')) || [];
+        let currentUser = JSON.parse(localStorage.getItem('r7_user')) || null;
+        let currentPlayerName = '';
+
+        // DOM Elements
+        const packagesGrid = document.getElementById('packages-grid');
+        const uidInput = document.getElementById('player-uid');
+        const playerBadge = document.getElementById('player-verified-badge');
+        const verifiedName = document.getElementById('verified-name');
+        const orderList = document.getElementById('order-history-list');
+
+        // Initialize App
+        window.onload = () => {
+            renderOrders();
+            updateUserUI();
+            checkSpinCooldown();
+        };
+
+        // Open Specific Category
+        function openCategory(catKey) {
+            activeCategory = catKey;
+            document.getElementById('categories-grid').classList.add('hidden');
+            document.getElementById('category-packages-view').classList.remove('hidden');
+            document.getElementById('back-to-categories-btn').classList.remove('hidden');
+            document.getElementById('active-category-title').textContent = categoryTitles[catKey] || 'প্যাকেজসমূহ';
+            renderPackages(catKey);
+        }
+
+        // Go Back to Category Cards
+        function showCategories() {
+            activeCategory = null;
+            document.getElementById('categories-grid').classList.remove('hidden');
+            document.getElementById('category-packages-view').classList.add('hidden');
+            document.getElementById('back-to-categories-btn').classList.add('hidden');
+        }
+
+        // Render Packages for Selected Category
+        function renderPackages(catKey) {
+            packagesGrid.innerHTML = '';
+            const filtered = packages.filter(p => p.category === catKey);
+
+            filtered.forEach(pkg => {
+                const isSelected = selectedPackage && selectedPackage.id === pkg.id;
+                const card = document.createElement('div');
+                card.onclick = () => selectPackage(pkg);
+                card.className = `package-card cursor-pointer rounded-xl p-3.5 border transition-all relative overflow-hidden ${
+                    isSelected 
+                    ? 'bg-amber-500/15 border-amber-500 shadow-lg shadow-amber-500/10' 
+                    : 'bg-slate-950/80 border-slate-800 hover:border-slate-700'
+                }`;
+
+                card.innerHTML = `
+                    ${pkg.tag ? `<span class="absolute top-0 right-0 bg-amber-500 text-slate-950 text-[10px] font-bold px-2 py-0.5 rounded-bl-lg">${pkg.tag}</span>` : ''}
+                    <div class="flex items-center gap-2.5 mb-2">
+                        <div class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 shrink-0">
+                            <i class="fa-solid fa-gem text-sm"></i>
+                        </div>
+                        <h4 class="text-xs sm:text-sm font-bold text-white leading-tight">${pkg.name}</h4>
+                    </div>
+                    <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-800/80">
+                        <span class="text-amber-400 font-bold text-sm sm:text-base">৳${pkg.price}</span>
+                        <span class="text-[11px] ${isSelected ? 'text-amber-400 font-semibold' : 'text-slate-500'}">
+                            ${isSelected ? '<i class="fa-solid fa-circle-check"></i> সিলেক্টেড' : 'সিলেক্ট'}
+                        </span>
+                    </div>
+                `;
+                packagesGrid.appendChild(card);
+            });
+        }
+
+        function selectPackage(pkg) {
+            selectedPackage = pkg;
+            if (activeCategory) {
+                renderPackages(activeCategory);
+            }
+            updateSummary();
+        }
+
+        function updateSummary() {
+            const pkgNameEl = document.getElementById('summary-pkg');
+            const totalEl = document.getElementById('summary-total');
+            if (selectedPackage) {
+                pkgNameEl.textContent = selectedPackage.name;
+                pkgNameEl.className = 'font-medium text-white';
+                totalEl.textContent = `৳${selectedPackage.price}`;
+            } else {
+                pkgNameEl.textContent = 'সিলেক্ট করা হয়নি';
+                pkgNameEl.className = 'font-medium text-slate-400';
+                totalEl.textContent = '৳0';
+            }
+        }
+
+        function verifyUID() {
+            const uid = uidInput.value.trim();
+            if (uid.length < 5) {
+                showToast('সঠিক Free Fire UID দিন', 'error');
+                return;
+            }
+            currentPlayerName = `Player_${uid.slice(-4)} (BD)`;
+            verifiedName.textContent = currentPlayerName;
+            playerBadge.classList.remove('hidden');
+            showToast('UID ভেরিফাই সফল হয়েছে!', 'success');
+        }
+
+        function copyNumber() {
+            const num = document.getElementById('pay-number').textContent;
+            const tempInput = document.createElement('input');
+            tempInput.value = num;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`নম্বর কপি হয়েছে: ${num}`, 'success');
+        }
+
+        // Auth & Profile Logic
+        function updateUserUI() {
+            const navText = document.getElementById('nav-user-text');
+            if (currentUser) {
+                navText.textContent = currentUser.name.split(' ')[0];
+                if (currentUser.uid && !uidInput.value) {
+                    uidInput.value = currentUser.uid;
+                }
+                const senderInput = document.getElementById('sender-phone');
+                if (senderInput && !senderInput.value) {
+                    senderInput.value = currentUser.phone;
+                }
+            } else {
+                navText.textContent = 'প্রোফাইল / সাইনআপ';
+            }
+        }
+
+        function openAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            const authView = document.getElementById('auth-view');
+            const profileView = document.getElementById('profile-view');
+            const title = document.getElementById('modal-title');
+
+            if (currentUser) {
+                title.textContent = 'আমার প্রোফাইল';
+                authView.classList.add('hidden');
+                profileView.classList.remove('hidden');
+                document.getElementById('prof-name').textContent = currentUser.name;
+                document.getElementById('prof-phone').textContent = currentUser.phone;
+                document.getElementById('prof-uid').textContent = currentUser.uid || 'দেওয়া হয়নি';
+            } else {
+                title.textContent = 'প্রোফাইল সেটআপ';
+                authView.classList.remove('hidden');
+                profileView.classList.add('hidden');
+            }
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveUserAuth() {
+            const name = document.getElementById('auth-name').value.trim();
+            const phone = document.getElementById('auth-phone').value.trim();
+            const uid = document.getElementById('auth-uid').value.trim();
+
+            if (!name || phone.length < 11) {
+                showToast('সঠিক নাম এবং ১১ সংখ্যার মোবাইল নম্বর দিন', 'error');
+                return;
+            }
+
+            currentUser = { name, phone, uid };
+            localStorage.setItem('r7_user', JSON.stringify(currentUser));
+            updateUserUI();
+            openAuthModal();
+            showToast('প্রোফাইল সেভ হয়েছে!', 'success');
+        }
+
+        function logoutUser() {
+            localStorage.removeItem('r7_user');
+            currentUser = null;
+            updateUserUI();
+            closeAuthModal();
+            showToast('লগআউট সফল হয়েছে', 'info');
+        }
+
+        // Direct Send Money Order Submission
+        function submitOrder() {
+            if (!currentUser) {
+                showToast('অর্ডার করার আগে অনুগ্রহ করে প্রোফাইল তৈরি করুন!', 'error');
+                openAuthModal();
+                return;
+            }
+
+            const uid = uidInput.value.trim();
+            if (!uid || uid.length < 5) {
+                showToast('অনুগ্রহ করে সঠিক Player UID দিন', 'error');
+                uidInput.focus();
+                return;
+            }
+            if (!selectedPackage) {
+                showToast('একটি ডায়মন্ড প্যাকেজ সিলেক্ট করুন', 'error');
+                return;
+            }
+
+            const senderPhone = document.getElementById('sender-phone').value.trim();
+            const trxId = document.getElementById('trx-id').value.trim().toUpperCase();
+
+            if (!/^01[3-9]\d{8}$/.test(senderPhone)) {
+                showToast('সঠিক ১১ সংখ্যার বিকাশ নম্বর দিন (01XXXXXXXXX)', 'error');
+                document.getElementById('sender-phone').focus();
+                return;
+            }
+
+            if (!/^[A-Z0-9]{10}$/.test(trxId) || !/[A-Z]/.test(trxId) || !/[0-9]/.test(trxId)) {
+                showToast('সঠিক ১০ অক্ষরের bKash TrxID দিন (ইংরেজি অক্ষর ও সংখ্যা মিলিয়ে)', 'error');
+                document.getElementById('trx-id').focus();
+                return;
+            }
+
+            const orderId = 'R7-' + Math.floor(1000 + Math.random() * 9000);
+            const playerName = (currentUser && currentUser.name) ? currentUser.name : (currentPlayerName || `Player_${uid.slice(-4)}`);
+
+            const newOrder = {
+                id: orderId,
+                uid: uid,
+                packageName: selectedPackage.name,
+                price: selectedPackage.price,
+                method: selectedPayment.method,
+                trxId: trxId,
+                status: 'Pending',
+                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+            };
+
+            orders.unshift(newOrder);
+            localStorage.setItem('r7_orders', JSON.stringify(orders));
+            renderOrders();
+
+            const adminWhatsApp = "8801825349907";
+            const rawMessage = 
+`নতুন অর্ডার - R7 Topup
+------------------------
+Order ID: #${orderId}
+Player Name: ${playerName}
+Player UID: ${uid}
+Package: ${selectedPackage.name}
+Amount Paid: ${selectedPackage.price} Taka
+Payment Method: ${selectedPayment.method} (Send Money)
+Sender Number: ${senderPhone}
+Transaction ID: ${trxId}
+------------------------
+দয়া করে দ্রুত ডায়মন্ড ডেলিভারি দিন।`;
+
+            const encodedMessage = encodeURIComponent(rawMessage);
+            window.location.href = `https://wa.me/${adminWhatsApp}?text=${encodedMessage}`;
+
+            document.getElementById('trx-id').value = '';
+            showToast('অর্ডার তৈরি হয়েছে! WhatsApp-এ মেসেজ পাঠান।', 'success');
+        }
+
+        function renderOrders() {
+            if (orders.length === 0) {
+                orderList.innerHTML = `<p class="text-xs text-slate-500 text-center py-4">এখনো কোনো অর্ডার করা হয়নি।</p>`;
+                return;
+            }
+
+            orderList.innerHTML = orders.map(order => `
+                <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3 flex items-center justify-between text-xs">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-mono font-bold text-amber-400">#${order.id}</span>
+                            <span class="text-slate-500">• ${order.time}</span>
+                        </div>
+                        <p class="text-white font-semibold mt-0.5">${order.packageName} <span class="text-slate-400 font-normal">(UID: ${order.uid})</span></p>
+                        <p class="text-[11px] text-slate-500 font-mono mt-0.5">TrxID: ${order.trxId}</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-bold text-white mb-1">৳${order.price}</p>
+                        <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                            ${order.status}
+                        </span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Toast Helper
+        function showToast(msg, type = 'info') {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            const toastIcon = document.getElementById('toast-icon');
+
+            toastMsg.textContent = msg;
+            if (type === 'success') {
+                toastIcon.className = 'fa-solid fa-circle-check text-emerald-400';
+            } else if (type === 'error') {
+                toastIcon.className = 'fa-solid fa-circle-exclamation text-red-400';
+            } else {
+                toastIcon.className = 'fa-solid fa-circle-info text-amber-400';
+            }
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Lucky Spin Logic (Always lands on '0', 24h cooldown, requires signup)
+        let wheelRotation = 0;
+        let isSpinning = false;
+
+        function checkSpinCooldown() {
+            const lastSpin = localStorage.getItem('r7_last_spin');
+            const spinBtn = document.getElementById('spin-btn');
+            const statusText = document.getElementById('spin-status-text');
+            if (!lastSpin || !spinBtn) return;
+
+            const elapsed = Date.now() - parseInt(lastSpin, 10);
+            const cooldown = 24 * 60 * 60 * 1000;
+
+            if (elapsed < cooldown) {
+                const remainingMs = cooldown - elapsed;
+                const hrs = Math.floor(remainingMs / (1000 * 60 * 60));
+                const mins = Math.floor((remainingMs % (1000 * 60 * 60)) / (1000 * 60));
+                spinBtn.disabled = true;
+                spinBtn.innerHTML = `<i class="fa-solid fa-clock mr-1"></i> অপেক্ষা করুন`;
+                statusText.textContent = `পরবর্তী স্পিন: ${hrs} ঘণ্টা ${mins} মিনিট পর`;
+                statusText.className = 'text-[11px] text-amber-400 font-medium';
+            } else {
+                spinBtn.disabled = false;
+                spinBtn.innerHTML = `<i class="fa-solid fa-play mr-1"></i> স্পিন করুন`;
+                statusText.textContent = 'প্রতি ২৪ ঘণ্টায় ১ বার ফ্রি স্পিন করতে পারবেন।';
+                statusText.className = 'text-[11px] text-slate-400';
+            }
+        }
+
+        function startLuckySpin() {
+            if (!currentUser) {
+                showToast('স্পিন করার আগে অনুগ্রহ করে প্রোফাইল তৈরি করুন!', 'error');
+                openAuthModal();
+                return;
+            }
+
+            if (isSpinning) return;
+
+            const lastSpin = localStorage.getItem('r7_last_spin');
+            const cooldown = 24 * 60 * 60 * 1000;
+            if (lastSpin && (Date.now() - parseInt(lastSpin, 10)) < cooldown) {
+                checkSpinCooldown();
+                showToast('আপনি আজকের স্পিন করে ফেলেছেন! ২৪ ঘণ্টা পর আবার চেষ্টা করুন।', 'error');
+                return;
+            }
+
+            isSpinning = true;
+            const wheel = document.getElementById('spin-wheel');
+            const spinBtn = document.getElementById('spin-btn');
+            spinBtn.disabled = true;
+
+            const targetAngle = 315;
+            const currentMod = wheelRotation % 360;
+            const extraSpins = 360 * 6;
+            const delta = (targetAngle - currentMod + 360) % 360;
+            wheelRotation += extraSpins + delta;
+
+            wheel.style.transform = `rotate(${wheelRotation}deg)`;
+
+            setTimeout(() => {
+                isSpinning = false;
+                localStorage.setItem('r7_last_spin', Date.now().toString());
+                checkSpinCooldown();
+                showToast('দুঃখিত! এবার 0 উঠেছে। ২৪ ঘণ্টা পর আবার চেষ্টা করুন!', 'info');
+            }, 4100);
+        }
+    </script>
+</body>
+</html>
